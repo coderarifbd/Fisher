@@ -1,41 +1,7 @@
 import type { Metadata, Viewport } from "next";
-import {
-  Libre_Baskerville,
-  Cormorant_Garamond,
-  Inter,
-  Manrope,
-} from "next/font/google";
 import { firmConfig } from "@/config/firm";
 import { MotionProvider } from "@/components/MotionPrimitives";
 import "./globals.css";
-
-const libreBaskerville = Libre_Baskerville({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  variable: "--font-libre-baskerville",
-  display: "swap",
-});
-
-const cormorantGaramond = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-cormorant-garamond",
-  display: "swap",
-});
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  variable: "--font-inter",
-  display: "swap",
-});
-
-const manrope = Manrope({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-manrope",
-  display: "swap",
-});
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL || "https://www.tampaiplaw.com";
@@ -142,11 +108,18 @@ export default function RootLayout({
   const legalServiceJsonLd = buildLegalServiceSchema();
 
   return (
-    <html
-      lang="en"
-      className={`${libreBaskerville.variable} ${cormorantGaramond.variable} ${inter.variable} ${manrope.variable}`}
-    >
+    <html lang="en">
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Libre+Baskerville:wght@400;700&family=Manrope:wght@400;500;600&display=swap"
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

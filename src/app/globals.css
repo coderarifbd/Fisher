@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+:root {
+  --font-libre-baskerville: "Libre Baskerville";
+  --font-cormorant-garamond: "Cormorant Garamond";
+  --font-inter: "Inter";
+  --font-manrope: "Manrope";
+}
+
 @theme inline {
   --color-navy-primary: #091727;
   --color-navy-secondary: #10243a;
