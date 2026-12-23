@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 156" fill="none" role="img" aria-label="FISHER — Intellectual Property Law">
+  <g transform="translate(98, 4)">
+    <rect x="2" y="2" width="60" height="60" stroke="#B79A67" stroke-width="1.5"/>
+    <rect x="6.5" y="6.5" width="51" height="51" stroke="#B79A67" stroke-width="0.65" stroke-opacity="0.5"/>
+    <path d="M18 16H46V22.5H44.3C43.7 19.4 42.3 18.2 38.8 18.2H27.2V30.8H35.8C38.4 30.8 39.5 29.8 40 27.4H41.6V36.4H40C39.5 34 38.4 33 35.8 33H27.2V44.4C27.2 46.2 28 46.8 31.2 47V48.5H18V47C21.2 46.8 22 46.2 22 44.4V20.1C22 18.3 21.2 17.7 18 17.5V16Z" fill="#FFFFFF"/>
+    <line x1="27.2" y1="48.5" x2="46" y2="48.5" stroke="#B79A67" stroke-width="0.75" stroke-opacity="0.65"/>
+  </g>
+  <line x1="86" y1="84" x2="174" y2="84" stroke="#B79A67" stroke-width="0.75" stroke-opacity="0.6"/>
+  <text x="130" y="114" text-anchor="middle" fill="#FFFFFF" font-family="'Libre Baskerville', Georgia, 'Times New Roman', serif" font-size="25" font-weight="400" letter-spacing="8">FISHER</text>
+  <text x="130" y="136" text-anchor="middle" fill="#B79A67" font-family="'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="9.2" font-weight="500" letter-spacing="3.2">INTELLECTUAL PROPERTY LAW</text>
+</svg>
